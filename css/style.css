@@ -1,0 +1,316 @@
+/* ==========================================
+   LÊ+ - ESTILOS GERAIS
+========================================== */
+
+/* Fonte */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+html,
+body{
+
+    height:100%;
+
+}
+
+body{
+
+    display:flex;
+
+    flex-direction:column;
+
+    min-height:100vh;
+
+}
+
+main{
+
+    flex:1;
+
+}
+
+footer{
+
+    margin-top:auto;
+
+}
+
+/* Variáveis */
+
+:root{
+
+    --azul:#4A90E2;
+    --verde:#2E8B57;
+    --verde-claro:#9ED9B5;
+    --laranja:#F4A261;
+    --rosa:#E76F8A;
+
+    --branco:#FFFFFF;
+    --cinza:#EEF2F5;
+    --cinza-card:#F8FAFC;
+
+    --texto:#222222;
+    --texto-secundario:#666666;
+
+    --radius:20px;
+
+    --sombra:0 10px 25px rgba(0,0,0,.08);
+
+    --transicao:.3s;
+
+}
+
+/* ===========================
+      MODO ESCURO
+=========================== */
+
+body.dark{
+
+    --branco:#1E293B;
+    --cinza:#0F172A;
+    --cinza-card:#334155;
+
+    --texto:#F8FAFC;
+    --texto-secundario:#CBD5E1;
+
+}
+
+/* ===========================
+      BODY
+=========================== */
+
+body{
+
+    background:var(--cinza);
+
+    color:var(--texto);
+
+    font-family:'Poppins',sans-serif;
+
+    transition:.4s;
+
+    overflow-x:hidden;
+
+}
+
+/* ===========================
+      LINKS
+=========================== */
+
+a{
+
+    text-decoration:none;
+
+    color:inherit;
+
+}
+
+/* ===========================
+      LISTAS
+=========================== */
+
+ul{
+
+    list-style:none;
+
+}
+
+/* ===========================
+      IMAGENS
+=========================== */
+
+img{
+
+    max-width:100%;
+
+    display:block;
+
+}
+
+/* ===========================
+      BOTÕES
+=========================== */
+
+button{
+
+    border:none;
+
+    outline:none;
+
+    cursor:pointer;
+
+    transition:var(--transicao);
+
+}
+
+/* ===========================
+      CONTAINER
+=========================== */
+
+.container{
+
+    width:90%;
+
+    max-width:1300px;
+
+    margin:auto;
+
+}
+
+/* ===========================
+      TÍTULOS
+=========================== */
+
+h1,
+h2,
+h3,
+h4{
+
+    font-weight:700;
+
+    color:var(--texto);
+
+}
+
+/* ===========================
+      PARÁGRAFOS
+=========================== */
+
+p{
+
+    color:var(--texto-secundario);
+
+    line-height:1.8;
+
+}
+
+/* ===========================
+      CARDS
+=========================== */
+
+.card{
+
+    background:var(--cinza-card);
+
+    border-radius:var(--radius);
+
+    box-shadow:var(--sombra);
+
+}
+
+/* ===========================
+      EFEITO GLASS
+=========================== */
+
+.glass{
+
+    background:rgba(255,255,255,.45);
+
+    backdrop-filter:blur(16px);
+
+    border:1px solid rgba(255,255,255,.25);
+
+}
+
+/* ===========================
+      SCROLL
+=========================== */
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+    height:8px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--azul);
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:var(--cinza);
+
+}
+
+/* ===========================
+      SELEÇÃO DE TEXTO
+=========================== */
+
+::selection{
+
+    background:var(--azul);
+
+    color:white;
+
+}
+
+/* ===========================
+      ANIMAÇÃO PADRÃO
+=========================== */
+
+.fade{
+
+    animation:fade .5s ease;
+
+}
+
+.topoEscola{
+
+    width:100%;
+
+    background:var(--azul);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:10px 0;
+
+}
+
+.topoEscola img{
+
+    height:120px;
+
+    object-fit:contain;
+
+}
+
+@keyframes fade{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(15px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}

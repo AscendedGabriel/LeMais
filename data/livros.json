@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "titulo": "Dom Casmurro",
+    "autor": "Machado de Assis",
+    "categoria": "Literatura Brasileira",
+    "imagem": "img/livros/dom-casmurro.jpg",
+    "avaliacao": 4.8,
+    "descricao": "Um dos maiores clássicos da literatura brasileira."
+  },
+  {
+    "id": 2,
+    "titulo": "A Moreninha",
+    "autor": "Joaquim Manuel de Macedo",
+    "categoria": "Literatura Brasileira",
+    "imagem": "img/livros/moreninha.jpg",
+    "avaliacao": 4.5,
+    "descricao": "Romance clássico da literatura brasileira."
+  },
+  {
+    "id": 3,
+    "titulo": "As Lusiadas",
+    "autor": "Luís de Camões",
+    "categoria": "Literatura Brasileira",
+    "imagem": "img/livros/as-lusiadas.jpg",
+    "avaliacao": 4.7,
+    "descricao": "A viagem de Vasco da Gama às Índias."
+  },
+  {
+    "id": 4,
+    "titulo": "O Guarani",
+    "autor": "José de Alencar",
+    "categoria": "Literatura Brasileira",
+    "imagem": "img/livros/o-guarani.jpg",
+    "avaliacao": 4.7,
+    "descricao": "Uma história de amor entre um indigena e uma portuguesa."
+  },
+  {
+    "id": 5,
+    "titulo": "Um Caso Para X",
+    "autor": "Sonia Salerno Forjaz",
+    "categoria": "Literatura Brasileira",
+    "imagem": "",
+    "avaliacao": 4.7,
+    "descricao": "Três casos resolvidos pelo garoto conhecido como Mister X."
+  },
+  {
+    "id": 6,
+    "titulo": "O Pequeno Príncipe",
+    "autor": "Antoine de Saint-Exupéry",
+    "categoria": "Literatura Infantil",
+    "imagem": "img/livros/pequeno-principe.jpg",
+    "avaliacao": 5.0,
+    "descricao": "Uma história emocionante sobre amizade e imaginação."
+  },
+  {
+    "id": 7,
+    "titulo": "Zé Carioca n° 499",
+    "autor": "Carl Barks",
+    "categoria": "Literatura Infantil",
+    "imagem": "img/livros/ze-carioca-499.jpg",
+    "avaliacao": 5.0,
+    "descricao": "Zé involuntariamente se torna um super-herói em um programa de TV."
+  },
+  {
+    "id": 8,
+    "titulo": "Procura-se Um Amigo",
+    "autor": "Desconhecido",
+    "categoria": "Literatura Infantil",
+    "imagem": "img/livros/procura-se-um-amigo.jpg",
+    "avaliacao": 5.0,
+    "descricao": "Uma criança procura Deus nas coisas mais simples e importantes da vida."
+  },
+  {
+    "id": 9,
+    "titulo": "Festa No Céu",
+    "autor": "Angela Lago",
+    "categoria": "Literatura Infantil",
+    "imagem": "img/livros/festa-no-ceu.jpg",
+    "avaliacao": 4.7,
+    "descricao": "Uma festa no céu que deixa os animais que não voam de fora."
+  },
+  {
+    "id": 10,
+    "titulo": "A Barca Da Tartaruga",
+    "autor": "Hernâni Donato",
+    "categoria": "Literatura Infantil",
+    "imagem": "img/livros/a-barca-da-tartaruga.jpg",
+    "avaliacao": 5.0,
+    "descricao": "Mesmo no desastre, é a união dos animais que salva todos."
+  },
+  {
+    "id": 11,
+    "titulo": "A Ovelhinha Perdida",
+    "autor": "Clara Esposito",
+    "categoria": "Livros Bíblicos",
+    "imagem": "img/livros/ovelhinha-perdida.jpg",
+    "avaliacao": 4.5,
+    "descricao": "Um livro sobre a palavra da ovelha perdida de Lucas capítulo 15, dos versículos 1-7."
+  },
+  {
+    "id": 12,
+    "titulo": "O Peregrino",
+    "autor": "John Bunyan",
+    "categoria": "Livros Bíblicos",
+    "imagem": "img/livros/o-peregrino.jpg",
+    "avaliacao": 4.8,
+    "descricao": "A Jornada do Cristão à Cidade Celestial."
+  },
+  {
+    "id": 13,
+    "titulo": "A Cidade De Deus - Parte 1",
+    "autor": "Agostinho de Hipona",
+    "categoria": "Livros Bíblicos",
+    "imagem": "img/livros/cidade-de-deus-parte1.jpg",
+    "avaliacao": 4.8,
+    "descricao": "Primeira tentativa de interpretar o mundo e tudo o que contém nele pela visão cristã."
+  },
+  {
+    "id": 14,
+    "titulo": "A Cidade De Deus - Parte 2",
+    "autor": "Agostinho de Hipona",
+    "categoria": "Livros Bíblicos",
+    "imagem": "img/livros/cidade-de-deus-parte2.jpg",
+    "avaliacao": 4.8,
+    "descricao": "Primeira tentativa de interpretar o mundo e tudo o que contém nele pela visão cristã."
+  },
+  {
+    "id": 15,
+    "titulo": "Em Seus Passos O Que Faria Jesus ?",
+    "autor": "Charles Sheldon",
+    "categoria": "Livros Bíblicos",
+    "imagem": "img/livros/em-seus-passos-o-que-faria-jesus.png",
+    "avaliacao": 5.0,
+    "descricao": "Em seus passos o que faria Jesus ?"
+  },
+  {
+    "id": 16,
+    "titulo": "A Viagem Ao Centro Da Terra",
+    "autor": "Júlio Verne",
+    "categoria": "Clássicos",
+    "imagem": "img/livros/a-viagem-ao-centro-da-terra.jpg",
+    "avaliacao": 4.3,
+    "descricao": "A expedição de um tio e seu sobrinho ao centro da Terra."
+  },
+  {
+    "id": 17,
+    "titulo": "O Mistério Da Ilha",
+    "autor": "Ana Maria Machado",
+    "categoria": "Clássicos",
+    "imagem": "",
+    "avaliacao": 5.0,
+    "descricao": "A aventura de duas crianças opostas em uma ilha deserta."
+  },
+  {
+    "id": 18,
+    "titulo": "Don Quixote",
+    "autor": "Miguel de Cervantes",
+    "categoria": "Clássicos",
+    "imagem": "",
+    "avaliacao": 4.7,
+    "descricao": "As aventuras de Don Quixote e seu fiel escudeiro Sancho Pança."
+  },
+  {
+    "id": 19,
+    "titulo": "Pinóquio",
+    "autor": "Carlo Collodi",
+    "categoria": "Clássicos",
+    "imagem": "img/livros/pinoquio.jpg",
+    "avaliacao": 4.9,
+    "descricao": "Um boneco de madeira que ganha vida !"
+  },
+  {
+    "id": 20,
+    "titulo": "Romeu e Julieta",
+    "autor": "William Shakespeare",
+    "categoria": "Clássicos",
+    "imagem": "img/livros/romeu-e-julieta.jpg",
+    "avaliacao": 5.0,
+    "descricao": "Romance de dois jovens apaixonados de familias inimigas."
+  }
+]

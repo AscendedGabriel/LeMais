@@ -1,0 +1,101 @@
+.paginaLivro{
+
+    max-width:1200px;
+
+    margin:auto;
+
+    padding:40px;
+
+}
+
+.voltar{
+
+    padding:12px 20px;
+
+    border:none;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    margin-bottom:30px;
+
+}
+
+.livroCompleto{
+
+    display:flex;
+
+    gap:40px;
+
+    align-items:flex-start;
+
+    background:rgba(255,255,255,.08);
+
+    border-radius:20px;
+
+    padding:30px;
+
+}
+
+.capa img{
+
+    width:280px;
+
+    border-radius:15px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.3);
+
+}
+
+.informacoes{
+
+    flex:1;
+
+}
+
+.informacoes h1{
+
+    margin-bottom:10px;
+
+}
+
+.informacoes h2{
+
+    color:#777;
+
+    margin-bottom:20px;
+
+}
+
+.categoria{
+
+    font-weight:bold;
+
+    margin-bottom:15px;
+
+}
+
+.estrelas{
+
+    font-size:24px;
+
+    margin-bottom:20px;
+
+}
+
+.favoritoGrande{
+
+    margin-top:30px;
+
+    padding:15px 25px;
+
+    border:none;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+}

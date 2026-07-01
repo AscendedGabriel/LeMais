@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Lê+ | Biblioteca Virtual</title>
+
+    <meta name="description"
+          content="Biblioteca virtual desenvolvida por alunas do 9º ano.">
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+    <link rel="stylesheet"
+          href="css/home.css">
+
+
+    <!-- Google Fonts -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- ============================= -->
+<!-- MENU LATERAL                  -->
+<!-- ============================= -->
+
+<aside class="sidebar" id="sidebar">
+
+    <div class="sidebar-top">
+
+        <div class="logoMenu">
+
+            <i class="fa-solid fa-book-open"></i>
+
+            <h2>Lê+</h2>
+
+        </div>
+
+        <button id="fecharMenu">
+
+            <i class="fa-solid fa-xmark"></i>
+
+        </button>
+
+    </div>
+
+    <nav>
+
+        <a href="index.html">
+
+            <i class="fa-solid fa-house"></i>
+
+            Início
+
+        </a>
+
+        <a href="pages/categoria.html">
+
+            <i class="fa-solid fa-book"></i>
+
+            Categorias
+
+        </a>
+
+        <a href="pages/novidades.html">
+
+            <i class="fa-solid fa-fire"></i>
+
+            Novidades
+
+        </a>
+
+        <a href="pages/top10.html">
+
+            <i class="fa-solid fa-ranking-star"></i>
+
+            Top 10
+
+        </a>
+
+        <a href="pages/favoritos.html">
+
+            <i class="fa-solid fa-heart"></i>
+
+            Favoritos
+
+        </a>
+
+        <a href="pages/alugar.html">
+            <i class="fa-solid fa-book"></i>
+
+            Alugar Livros
+        </a>
+
+        <a href="pages/doacoes.html">
+
+            <i class="fa-solid fa-hand-holding-heart"></i>
+
+            Doações
+
+        </a>
+
+        <a href="pages/ajuda.html">
+
+            <i class="fa-solid fa-envelope"></i>
+
+            Ajude-me
+
+        </a>
+
+    </nav>
+
+</aside>
+
+<div id="overlay"></div>
+
+<!-- ============================= -->
+<!-- CABEÇALHO                     -->
+<!-- ============================= -->
+
+<header>
+
+    <div class="topo">
+
+        <button id="abrirMenu">
+
+            <i class="fa-solid fa-bars"></i>
+
+        </button>
+
+        <div class="logo">
+
+            <i class="fa-solid fa-book-open"></i>
+
+            <div>
+
+                <h1>Lê+</h1>
+
+                <span>Instituto Nova Vida de Educação e Cultura.</span>
+
+            </div>
+
+        </div>
+
+        <div class="acoesTopo">
+
+            <button id="modoEscuro">
+
+                <i class="fa-solid fa-moon"></i>
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- PESQUISA -->
+
+    <div class="pesquisa">
+
+        <i class="fa-solid fa-magnifying-glass"></i>
+
+        <input
+            type="text"
+            id="pesquisa"
+            placeholder="Pesquise um livro...">
+
+        <div id="resultadosPesquisa"></div>
+
+    </div>
+
+</header>
+
+<!-- ============================= -->
+<!-- BANNER                        -->
+<!-- ============================= -->
+
+<section class="banner">
+
+    <div class="slides">
+
+        <div class="slide ativo">
+
+            <img src="img/banners/banner1.jpg" alt="Livro da Semana">
+
+            <div class="textoBanner">
+
+                <span>Livro da Semana</span>
+
+                <h2>Descubra novas histórias todos os dias.</h2>
+
+                <p>
+                    Explore clássicos, literatura brasileira,
+                    livros infantis e muito mais.
+                </p>
+
+                <button>
+
+                    Conheça Agora
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="slide">
+
+            <img src="img/banners/banner2.jpg" alt="Novidades">
+
+            <div class="textoBanner">
+
+                <span>Novidades</span>
+
+                <h2>Os livros mais recentes da biblioteca.</h2>
+
+                <button>
+
+                    Explorar
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="slide">
+
+            <img src="img/banners/banner3.jpg" alt="Doações">
+
+            <div class="textoBanner">
+
+                <span>Doe Livros</span>
+
+                <h2>Compartilhe conhecimento com outras pessoas.</h2>
+
+                <button>
+
+                    Saiba Mais
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================================= -->
+<!-- ESTATÍSTICAS -->
+<!-- ========================================= -->
+
+<section class="estatisticas">
+
+    <div class="cardInfo">
+
+        <i class="fa-solid fa-book"></i>
+
+        <h2>+500</h2>
+
+        <span>Livros Disponíveis</span>
+
+    </div>
+
+    <div class="cardInfo">
+
+        <i class="fa-solid fa-star"></i>
+
+        <h2>2.000+</h2>
+
+        <span>Avaliações</span>
+
+    </div>
+
+    <div class="cardInfo">
+
+        <i class="fa-solid fa-user-graduate"></i>
+
+        <h2>9º Ano</h2>
+
+        <span>Projeto Escolar</span>
+
+    </div>
+
+    <div class="cardInfo">
+
+        <i class="fa-solid fa-hand-holding-heart"></i>
+
+        <h2>Doe</h2>
+
+        <span>Incentive a leitura</span>
+
+    </div>
+
+</section>
+
+<!-- ========================================= -->
+<!-- CATEGORIAS -->
+<!-- ========================================= -->
+
+<section class="categorias">
+
+    <div class="tituloSessao">
+
+        <h2>Categorias</h2>
+
+        <a href="pages/categoria.html">
+
+            Ver todas
+
+        </a>
+
+    </div>
+
+    <div class="cardsCategorias">
+
+    <div class="categoria"
+         onclick="abrirCategoria('Literatura Brasileira')">
+
+        <i class="fa-solid fa-feather"></i>
+
+        <h3>Literatura Brasileira</h3>
+
+    </div>
+
+    <div class="categoria"
+         onclick="abrirCategoria('Literatura Infantil')">
+
+        <i class="fa-solid fa-child"></i>
+
+        <h3>Literatura Infantil</h3>
+
+    </div>
+
+    <div class="categoria"
+         onclick="abrirCategoria('Livros Bíblicos')">
+
+        <i class="fa-solid fa-cross"></i>
+
+        <h3>Livros Bíblicos</h3>
+
+    </div>
+
+    <div class="categoria"
+         onclick="abrirCategoria('Clássicos')">
+
+        <i class="fa-solid fa-landmark"></i>
+
+        <h3>Clássicos</h3>
+
+    </div>
+
+</div>
+
+</section>
+
+<!-- ========================================= -->
+<!-- LIVROS EM DESTAQUE -->
+<!-- ========================================= -->
+
+<section class="secaoLivros">
+
+    <div class="tituloSessao">
+
+        <h2>📚 Livros em Destaque</h2>
+
+        <a href="#">Ver todos</a>
+
+    </div>
+
+    <div class="carrossel" id="destaques">
+
+        <!-- Livro -->
+
+    </div>
+
+</section>
+
+<!-- ========================================= -->
+<!-- MAIS AVALIADOS -->
+<!-- ========================================= -->
+
+<section class="secaoLivros">
+
+    <div class="tituloSessao">
+
+        <h2>⭐ Mais Avaliados</h2>
+
+    </div>
+
+    <div class="carrossel" id="avaliados">
+
+        <!-- Os livros serão carregados via JavaScript -->
+
+    </div>
+
+</section>
+
+<!-- ========================================= -->
+<!-- NOVIDADES -->
+<!-- ========================================= -->
+
+<section class="secaoLivros">
+
+    <div class="tituloSessao">
+
+        <h2>🆕 Novidades</h2>
+
+    </div>
+
+    <div class="carrossel" id="novidades">
+
+    </div>
+
+</section>
+
+<!-- ========================================= -->
+<!-- FRASE -->
+<!-- ========================================= -->
+
+<section class="frase">
+
+    <h2>
+
+        "Um livro pode mudar uma vida inteira."
+
+    </h2>
+
+    <p>
+
+        Descubra novas histórias, compartilhe conhecimento
+        e incentive a leitura.
+
+    </p>
+
+</section>
+
+<!-- ========================================= -->
+<!-- SOBRE O PROJETO -->
+<!-- ========================================= -->
+
+<section class="sobre">
+
+    <div class="container">
+
+        <div class="textoSobre">
+
+            <h2>Sobre o Lê+</h2>
+
+            <p>
+
+                O <strong>Lê+</strong> é uma biblioteca virtual criada para
+                incentivar a leitura e facilitar o acesso aos livros de forma
+                simples, organizada e acessível.
+
+            </p>
+
+            <p>
+
+                Aqui você poderá encontrar livros de diferentes categorias,
+                conhecer novas histórias e descobrir obras clássicas da
+                literatura.
+
+            </p>
+
+            <p>
+                <strong>Feito pelo 9° ano de 2026</strong>.
+            </p>
+
+        </div>
+
+        <div class="imagemSobre">
+
+            <img src="img/sobre.png"
+                 alt="Ilustração de leitura">
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================================= -->
+<!-- RODAPÉ -->
+<!-- ========================================= -->
+
+<footer>
+
+    <div class="footerContainer">
+
+        <div class="footerLogo">
+
+            <h2>Lê+</h2>
+
+            <p>
+
+                Biblioteca Virtual
+
+            </p>
+
+        </div>
+
+        <div class="footerLinks">
+
+            <h3>Navegação</h3>
+
+            <a href="index.html">Início</a>
+
+            <a href="pages/categoria.html">Categorias</a>
+
+            <a href="pages/top10.html">Top 10</a>
+
+            <a href="pages/doacoes.html">Doações</a>
+
+            <a href="pages/ajuda.html">Ajude-me</a>
+
+        </div>
+
+        <div class="footerProjeto">
+
+            <h3>Projeto</h3>
+
+            <p>
+
+                Este site foi desenvolvido por alunas do
+                <strong>9º ano</strong>, com o objetivo de incentivar a leitura,
+                promover o acesso à literatura e estimular o hábito da leitura
+                entre os estudantes.
+
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="copyright">
+
+        © 2026 Lê+ • Todos os direitos reservados.
+
+    </div>
+
+</footer>
+
+<!-- ========================================= -->
+<!-- SCRIPTS -->
+<!-- ========================================= -->
+
+<script src="js/menu.js"></script>
+<script src="js/slider.js"></script>
+<script src="js/pesquisa.js"></script>
+<script src="js/router.js"></script>
+<script src="js/api.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/components.js"></script>
+<script src="js/livros.js"></script>
+<script src="js/darkmode.js"></script>
+
+</body>
+</html>
